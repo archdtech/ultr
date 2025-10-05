@@ -1,0 +1,23 @@
+~/workspace$ rm -f .git/index.lock
+git add vite.config.js server.js src/pages/careers/
+git commit -m "Add Resend email integration with security hardening"
+git push https://archdtech:$GITHUB_P_ACCESS_TOKEN@github.com/archdtech/ultr.git
+error: invalid object 100644 b8c7a1d4ee29e53d4670128d26aa20f52a2b8533 for 'attached_assets/Pasted--Act-I-Dawn-Dialogue-OUD-Opens-with-taqsim-in-maqam-Hijaz-tremolo-technique-creating-shimmer-1742986506930.txt'
+error: invalid object 100644 b8c7a1d4ee29e53d4670128d26aa20f52a2b8533 for 'attached_assets/Pasted--Act-I-Dawn-Dialogue-OUD-Opens-with-taqsim-in-maqam-Hijaz-tremolo-technique-creating-shimmer-1742986506930.txt'
+error: Error building trees
+error: src refspec refs/heads/main does not match any
+error: failed to push some refs to 'https://github.com/archdtech/ultr.git'
+~/workspace$ ^C
+~/workspace$ git rm --cached 'attached_assets/Pasted--Act-I-Dawn-Dialogue-OUD-Opens-with-taqsim-in-maqam-Hijaz-tremolo-technique-creating-shimmer-1742986506930.txt'
+rm 'attached_assets/Pasted--Act-I-Dawn-Dialogue-OUD-Opens-with-taqsim-in-maqam-Hijaz-tremolo-technique-creating-shimmer-1742986506930.txt'
+~/workspace$ git add vite.config.js server.js src/pages/careers/ src/pages/ApplyFounder.tsx src/pages/ApplyPartner.tsx src/pages/Contact.tsx
+~/workspace$ git commit -m "Add Resend email integration with security hardening"
+error: invalid object 100644 d3858bd54b07892186bd46dbecdd6ff5e5311561 for 'attached_assets/Pasted--plugin-vite-react-babel-home-runner-workspace-src-pages-Portfolio-tsx-Expected-corresponding-JSX-1742986527022.txt'
+error: invalid object 100644 d3858bd54b07892186bd46dbecdd6ff5e5311561 for 'attached_assets/Pasted--plugin-vite-react-babel-home-runner-workspace-src-pages-Portfolio-tsx-Expected-corresponding-JSX-1742986527022.txt'
+error: Error building trees
+~/workspace$ git push https://archdtech:$GITHUB_P_ACCESS_TOKEN@github.com/archdtech/ultr.git main
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/archdtech/ultr.git'
+~/workspace$ ^C
+~/workspace$ 
+

@@ -1,0 +1,54 @@
+[plugin:vite:esbuild] Transform failed with 6 errors:
+/home/runner/workspace/src/utils/animations.ts:62:13: ERROR: Multiple exports with the same name "textReveal"
+/home/runner/workspace/src/utils/animations.ts:62:13: ERROR: The symbol "textReveal" has already been declared
+/home/runner/workspace/src/utils/animations.ts:74:13: ERROR: Multiple exports with the same name "titleSlide"
+/home/runner/workspace/src/utils/animations.ts:74:13: ERROR: The symbol "titleSlide" has already been declared
+/home/runner/workspace/src/utils/animations.ts:89:13: ERROR: Multiple exports with the same name "staggerCards"
+...
+/home/runner/workspace/src/utils/animations.ts:62:13
+Multiple exports with the same name "textReveal"
+60 |  gsap.registerPlugin(ScrollTrigger);
+61 |  
+62 |  export const textReveal = (selector: string, delay: number = 0) => {
+   |               ^
+63 |    const text = new SplitType(selector, { types: 'lines, words' });
+64 |    gsap.from(text.words, {
+
+The symbol "textReveal" has already been declared
+60 |  gsap.registerPlugin(ScrollTrigger);
+61 |  
+62 |  export const textReveal = (selector: string, delay: number = 0) => {
+   |               ^
+63 |    const text = new SplitType(selector, { types: 'lines, words' });
+64 |    gsap.from(text.words, {
+
+Multiple exports with the same name "titleSlide"
+72 |  };
+73 |  
+74 |  export const titleSlide = (selector: string, direction: 'left' | 'right' = 'left') => {
+   |               ^
+75 |    gsap.from(selector, {
+76 |      scrollTrigger: {
+
+The symbol "titleSlide" has already been declared
+72 |  };
+73 |  
+74 |  export const titleSlide = (selector: string, direction: 'left' | 'right' = 'left') => {
+   |               ^
+75 |    gsap.from(selector, {
+76 |      scrollTrigger: {
+
+Multiple exports with the same name "staggerCards"
+87 |  };
+88 |  
+89 |  export const staggerCards = (selector: string) => {
+   |               ^
+90 |    gsap.from(selector, {
+91 |      scrollTrigger: {
+
+The symbol "staggerCards" has already been declared
+87 |  };
+88 |  
+89 |  export const staggerCards = (selector: string) => {
+   |               ^
+90 |    gsap.from(selector, {

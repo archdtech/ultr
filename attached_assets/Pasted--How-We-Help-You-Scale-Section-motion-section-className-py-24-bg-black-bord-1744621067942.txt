@@ -1,0 +1,76 @@
+/* How We Help You Scale Section */}
+      <motion.section 
+        className="py-24 bg-black border-b border-gray-800"
+        initial={{ opacity: 0 }}
+        whileInView={{ opacity: 1 }}
+        viewport={{ once: true }}
+      >
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div className="text-center mb-16" {...fadeIn}>
+            <h2 className="text-4xl font-bold mb-6">How We Help You Scale</h2>
+            <p className="text-xl text-gray-400 max-w-3xl mx-auto">Comprehensive support at every stage of your growth journey</p>
+          </motion.div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <motion.div 
+              className="bg-[#0D0D0D] p-8 rounded-lg border border-gray-800 hover:border-[#FF3D22] transition-all duration-300"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              whileHover={{ y: -5 }}
+            >
+              <div className="h-12 w-12 bg-[#191919] rounded-full flex items-center justify-center mb-6">
+                <Target className="w-6 h-6 text-[#FF3D22]" />
+              </div>
+              <h3 className="text-xl font-bold mb-4">Strategy</h3>
+              <p className="text-gray-400">Market analysis, entry planning, and growth roadmaps tailored to your specific needs.</p>
+            </motion.div>
+
+            <motion.div 
+              className="bg-[#0D0D0D] p-8 rounded-lg border border-gray-800 hover:border-[#FF3D22] transition-all duration-300"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
+              whileHover={{ y: -5 }}
+            >
+              <div className="h-12 w-12 bg-[#191919] rounded-full flex items-center justify-center mb-6">
+                <Users className="w-6 h-6 text-[#FF3D22]" />
+              </div>
+              <h3 className="text-xl font-bold mb-4">Team</h3>
+              <p className="text-gray-400">Building high-performing teams and organizational structures optimized for growth.</p>
+            </motion.div>
+
+            <motion.div 
+              className="bg-[#0D0D0D] p-8 rounded-lg border border-gray-800 hover:border-[#FF3D22] transition-all duration-300"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3 }}
+              whileHover={{ y: -5 }}
+            >
+              <div className="h-12 w-12 bg-[#191919] rounded-full flex items-center justify-center mb-6">
+                <Network className="w-6 h-6 text-[#FF3D22]" />
+              </div>
+              <h3 className="text-xl font-bold mb-4">Network</h3>
+              <p className="text-gray-400">Opening doors to key partners, customers, investors, and talent across markets.</p>
+            </motion.div>
+
+            <motion.div 
+              className="bg-[#0D0D0D] p-8 rounded-lg border border-gray-800 hover:border-[#FF3D22] transition-all duration-300"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.4 }}
+              whileHover={{ y: -5 }}
+            >
+              <div className="h-12 w-12 bg-[#191919] rounded-full flex items-center justify-center mb-6">
+                <Rocket className="w-6 h-6 text-[#FF3D22]" />
+              </div>
+              <h3 className="text-xl font-bold mb-4">Execution</h3>
+              <p className="text-gray-400">Hands-on support to implement growth strategies and operational improvements.</p>
+            </motion.div>
+          </div>
+        </div>
+      </motion.section>

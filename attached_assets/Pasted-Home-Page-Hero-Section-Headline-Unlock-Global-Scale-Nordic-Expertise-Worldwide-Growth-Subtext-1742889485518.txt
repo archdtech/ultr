@@ -1,0 +1,80 @@
+Home Page:
+
+Hero Section:
+
+Headline: Unlock Global Scale: Nordic Expertise, Worldwide Growth
+Subtext: Hands-on venture building for international scaleups. We specialize in accelerated Nordic market entry, with deep expertise in Sweden, and broader global expansion.
+CTAs:
+"Explore Nordic & Swedish Solutions"
+"View All Services"
+Solutions Section:
+
+Headline: Your Tailored Growth Pathways
+Subsections:
+Nordic & Swedish Market Entry:
+Description: Accelerated 90-day launch methodology for Nordic markets, with specialized focus on Sweden. Navigate complex regulatory landscapes and build strong local foundations.
+CTA: "Discover Nordic Entry"
+Global Scaleup Services:
+Description: Comprehensive venture-building support, from strategy to execution, for scaleups expanding internationally. We provide operational support, investment model expertise, and market analysis.
+CTA: "Explore Global Services"
+Industry Specializations:
+Description: Deep expertise in Fintech, AI, and ClimateTech across all markets. We understand the unique challenges and opportunities in these sectors.
+CTA: "Industry Insights"
+Impact Section:
+
+Headline: Global Impact, Nordic Success
+Subtext: See how we've propelled scaleups to success across diverse markets, with notable achievements in the Nordic region and Sweden.
+(Use a tab system or filter to separate Nordic/Swedish case studies from others)
+Insights Section:
+
+Headline: Global Insights, Nordic & Swedish Strategies
+Subtext: Actionable insights and expert analysis on scaling businesses, with specialized knowledge of the Nordic and Swedish markets.
+(Categorize articles by region and industry)
+Careers Page:
+
+Hero Section:
+Headline: Shape the Future of Global Tech, With Nordic Roots
+Subtext: Join Ultiro and contribute to international tech success, with a strong focus on the dynamic Nordic and Swedish markets.
+Why Ultiro Section:
+(Keep as is, but add a sentence about the unique work enviroment of the nordic countries)
+Leadership Section:
+(Ensure bios highlight both Nordic and international experience)
+Add a new Section: "Life in Sweden and the Nordics"
+Talk about the advantages of working in Sweden and the Nordic region, and the tech industry within.
+CTA Section:
+(Keep CTAs, but ensure roles are relevant to both Nordic/Swedish and global operations)
+Navigation Links:
+
+"Nordic & Swedish Solutions"
+"Global Services"
+"Investment Models"
+"Studio" (Consider renaming to "Our Approach")
+"Programs"
+"Portfolio"
+"Insights"
+"About"
+"Careers"
+"Apply as Founder"
+"Apply as Partner"
+Additional Pages/Sections (New Content):
+
+Nordic & Swedish Solutions Page:
+Detailed explanation of the 90-day Nordic launch methodology.
+Key statistics and insights about the Nordic and Swedish markets.
+Information about regulatory navigation, team building, and partnership development.
+Information about the RBF funding, and Almi grants.
+Investment Models Page:
+Clear descriptions of Equity Partnership, Revenue Share, and Hybrid Model options.
+Benefits and considerations for each model.
+Examples of when each model is best used.
+Team Page:
+Professional headshots and detailed bios.
+Highlight both Nordic and international experience.
+Showcase specific industry expertise.
+Key Copy Principles:
+
+Clarity: Use clear and concise language.
+Balance: Emphasize both Nordic/Swedish expertise and global capabilities.
+Value Proposition: Reinforce the benefits of hands-on venture building and aligned incentives.
+Consistency: Maintain a consistent brand voice.
+SEO: Use relevant keywords throughout the website.

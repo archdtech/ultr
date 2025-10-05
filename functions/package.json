@@ -1,0 +1,10 @@
+{
+  "name": "ultiro-functions",
+  "version": "1.0.0",
+  "description": "Netlify functions for Ultiro website",
+  "main": "send-email.js",
+  "dependencies": {
+    "nodemailer": "^6.9.3",
+    "dotenv": "^16.3.1"
+  }
+}

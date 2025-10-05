@@ -1,0 +1,61 @@
+Overall Strategy:
+
+Shift Focus: The website should now heavily emphasize the Swedish market entry and venture-building services, particularly for Fintech, AI, and ClimateTech scaleups.
+Integrate Key Messaging: Incorporate the key value propositions and unique selling points from the presentation into the website copy.
+Reflect Expertise: Showcase Ultiro's deep expertise in the Swedish market and the specific industries it targets.
+Specific Changes:
+
+1. Home Page:
+
+Hero Section:
+Replace "WE BUILD AT SCALE WITH YOU" with "Beyond Market Entry: Building Your Swedish Success."
+Update the subtext to "Complete Venture Building for International Scaleups entering the Swedish market, specializing in Fintech, AI, and ClimateTech."
+Change the CTAs to:
+"Schedule Discovery Workshop" (instead of "Apply as Founder")
+"Partner with Us" (keep this one)
+Solutions Section:
+Headline: "Your Swedish Growth Partners"
+Replace the existing solutions with:
+"Swedish Market Entry":
+Description: "Comprehensive venture-building services tailored for Fintech, AI, and ClimateTech scaleups. From legal setup to strategic partnerships, we build your success in Sweden."
+CTA: "Schedule Discovery Workshop"
+"Strategic Partnerships":
+Description: "Leverage our network to access key buyers, investors, and local partners in the Swedish market."
+CTA: "Partner with Us"
+"Investment & Financing":
+Description: "Customized Revenue-Based Funding (RBF) roadmaps and access to Almi grants to fuel your Swedish expansion."
+CTA: "Learn More about RBF"
+Impact Section:
+Update case studies to reflect Swedish market success stories, using examples from the presentation (e.g., Fintech platform 3x conversion, SaaS scaleup team in 45 days, etc.).
+Change the Headline to "Swedish Success Stories"
+Insights Section:
+Create new articles focused on the Swedish market, such as:
+"Navigating Swedish Regulations for Fintech Scaleups"
+"The AI Opportunity in Sweden: Compliance and Growth"
+"Scaling ClimateTech in Sweden: Funding and Partnerships"
+Change the Headline to "Swedish Market Insights"
+2. Careers Page:
+
+Hero Section:
+Keep the headline, but adjust the subtext to emphasize contributing to Swedish tech success.
+Leadership Section:
+Ensure the leadership bios highlight their Swedish market expertise and connections. If needed update the bios to better reflect the swedish market focus.
+Add a new Section: "Life in Sweden" or something of that nature. This section should talk about the advantages of working in Sweden, and the tech industry inside of Sweden.
+CTA Section:
+Keep the CTAs, but ensure the "View All Positions" links to roles relevant to the Swedish market.
+3. Navigation Links:
+
+Add a link: "Sweden Market Entry" or "Swedish Solutions"
+Consider renaming "Studio" to "Our Approach" or "Venture Building."
+Ensure all links are working and up to date.
+4. Content from Slides:
+
+Integrate key statistics and quotes from the presentation slides into the website copy (e.g., "€500+ billion GDP," "#2 in Global Innovation Index," "Sweden isn’t just a market—it’s where future-ready businesses thrive.").
+Add a section about the RBF funding, and how Ultiro can help with it.
+Add a section that explains the different partnership models. Equity Partnership, Joint Venture, and Hybrid Model.
+Important Considerations:
+
+Visuals: Use high-quality images and videos that reflect the Swedish market and Ultiro's brand.
+SEO: Optimize website content for relevant keywords related to Swedish market entry, Fintech, AI, and ClimateTech.
+Mobile Responsiveness: Ensure the website is fully responsive and optimized for mobile devices.
+Call to Action Consistency: Maintain consistent and clear CTAs throughout the website.

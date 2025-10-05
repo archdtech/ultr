@@ -1,0 +1,69 @@
+# Ultiro Form Submission Fix - Deployment Instructions
+
+## Changes Made
+
+We've made several important changes to fix the form submission and email sending issues:
+
+1. **Updated netlify.toml** with proper redirect rules to ensure function requests aren't caught by the SPA fallback
+2. **Fixed frontend components** to always use `/.netlify/functions/send-email` directly
+3. **Added diagnostic tools** to help identify routing and environment variable issues
+4. **Enhanced error handling and logging** in both frontend and serverless functions
+
+## Deployment Steps
+
+1. **Push changes to your repository**:
+   ```bash
+   git add .
+   git commit -m "Fix form submission and email sending issues"
+   git push
+   ```
+
+2. **Verify Environment Variables in Netlify**:
+   - Go to Netlify dashboard > Your site > Site settings > Environment variables
+   - Ensure these variables are set:
+     - EMAIL_USER_GENERAL (Gmail address)
+     - EMAIL_PASS_GENERAL (App password, not regular password)
+     - EMAIL_TO_FOUNDER_GROUP (Recipient email for founder applications)
+     - EMAIL_TO_PARTNER_GROUP (Recipient email for partner applications)
+     - EMAIL_TO_GENERAL (General recipient email)
+
+3. **After Deployment**:
+   - Visit https://ultiro.se/api-test.html to test API endpoints
+   - Try both URL patterns to see which one works:
+     - /.netlify/functions/test
+     - /api/test
+   - Check Netlify function logs for any errors
+
+4. **If Issues Persist**:
+   - Check Netlify function logs for detailed error information
+   - Verify Gmail account settings allow app access
+   - Try using app-specific passwords instead of account password
+   - Check spam folders for any sent emails
+
+## Diagnostic Tools
+
+- **api-test.html**: Tests different API URL patterns to identify routing issues
+- **debug.js**: Netlify function that shows environment variable configuration
+- **test.js**: Simple function to verify function deployment and access
+
+## Common Issues and Solutions
+
+1. **HTML Response Instead of JSON**:
+   - This indicates a routing issue where the SPA fallback is catching function requests
+   - The updated netlify.toml file should fix this
+
+2. **404 Errors**:
+   - Check that functions directory is correctly specified in netlify.toml
+   - Verify that functions are being deployed correctly
+
+3. **Emails Not Being Received**:
+   - Check environment variables in Netlify dashboard
+   - Verify Gmail authentication settings
+   - Look for SMTP errors in function logs
+
+4. **Function Deployment Issues**:
+   - Netlify doesn't run a traditional server - functions are executed on-demand
+   - Check the Netlify deployment logs to ensure functions were deployed
+   - Verify the `functions` directory in netlify.toml matches your project structure
+   - Try running `netlify functions:list` in your terminal to see deployed functions
+   - Make sure dependencies in functions/package.json are being installed during deployment

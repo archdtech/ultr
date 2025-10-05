@@ -1,0 +1,28 @@
+The above error occurred in the <Home> component:
+
+    at Home (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/src/pages/Home.tsx?t=1745419782849:30:3)
+    at RenderedRoute (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=2d2417bd:4086:5)
+    at Routes (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=2d2417bd:4556:5)
+    at div
+    at Router (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=2d2417bd:4499:15)
+    at BrowserRouter (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=2d2417bd:5245:5)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+at Home (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/src/pages/Home.tsx?t=1745419782849:30:3)
+at RenderedRoute (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=2d2417bd:4086:5)
+at Routes (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=2d2417bd:4556:5)
+at div
+at Router (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=2d2417bd:4499:15)
+at BrowserRouter (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=2d2417bd:5245:5)
+at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+at t.value (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:17465)
+at new t (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:12630)
+at t.value (https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:32766)
+at https://bcb236cb-a7c7-4be7-9acf-356153e8663d-00-3ld86l1vvhzs8.spock.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:34400
+textReveal is not defined
